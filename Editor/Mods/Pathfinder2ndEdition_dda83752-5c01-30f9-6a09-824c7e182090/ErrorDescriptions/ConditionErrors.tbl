@@ -262,5 +262,167 @@
         <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_27" />
+        <field name="UUID" type="IdTableFieldDefinition" value="9f820e48-6dfa-4a9e-9c50-105ae7b54b00" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CantFear" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h70edc4c1gf547g0004g8cb9gfad8f7da07d0" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_28" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ce660b69-baec-4eb3-a67e-e47c5623f0b5" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_INVOKE_SPIRITS_SUSTAINED_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h43944bfbge214gc3bbg0b97g6a57728de62a" version="2" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_29" />
+        <field name="UUID" type="IdTableFieldDefinition" value="58d67199-e936-4a7f-bc00-d61dc22c0e3b" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="NoMovableSpellRange" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h174aaf51gbd19gfb97gcad7g66e86017ce4a" version="2" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_30" />
+        <field name="UUID" type="IdTableFieldDefinition" value="3e790b19-21f0-42bd-9225-da4a77fbd375" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="BothHandsFree" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h42b41b61g0378g16e7g09b1g62f1b926bff4" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_31" />
+        <field name="UUID" type="IdTableFieldDefinition" value="3395b733-3319-46a1-9e7f-fbcd8da74ad9" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_SHIELD_SPELL_BROKEN_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h265db762g9b07geacfgb71dg5199c4b904c6" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_32" />
+        <field name="UUID" type="IdTableFieldDefinition" value="fb9d5f87-38ae-4c16-bece-decb5fc79d46" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_RousingSplash_Immune_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h94367f59gdbfbge3d0g684fg221fdb9daf9d" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_33" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c521754d-ccd8-45bf-bfff-9b06418cf4f1" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_GuidanceImmune_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0b680257g0447g6714gbe4eg097b34ecdc45" version="2" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_34" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e60aa083-15b8-4f52-982a-fa97249472cf" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_GLASS_SHIELD_SPELL_BROKEN_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h859e151eg2866g7acbgf6c8g1035efbbf516" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_35" />
+        <field name="UUID" type="IdTableFieldDefinition" value="2142cfc9-b069-4aec-98b0-83bbe6a8e6c6" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_MONSTER_KNOCKDOWN_TARGET_False" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2cb8303fg8a06gcc87gaeccg5d27ed312567" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_36" />
+        <field name="UUID" type="IdTableFieldDefinition" value="abfcd1f1-f6fa-4a99-82be-501ddfb8abe1" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_MONSTER_GRAB_TARGET_False" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d61e249g064ege379g472fge6c7f376a1a1" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_37" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ebb306da-39f0-449a-8b39-5cff63081a56" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_SPOREBACK_FROG_SPORES_COOLDOWN_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hea602ea1gd8c6g7122g031egbb317d256124" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_38" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e34e16f0-703f-493a-958f-5bd9e0e4d3ad" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_BLESS_SUSTAIN_BLOCKED_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7ace7373g6a9ag9413g4fe6g58e340e51ac1" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_39" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e50157fa-4f30-475b-95e1-172fb5415371" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_AnimatedAssault_Sustained_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf236936ege55egb06fgc552g5667840cd28d" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_40" />
+        <field name="UUID" type="IdTableFieldDefinition" value="566ccec6-ed19-48e3-8aab-cd80ce44478f" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_DisturbingKnowledgeImmune_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha7cc10e4gea42g4517g9241g114a69bd7308" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_123" />
+        <field name="UUID" type="IdTableFieldDefinition" value="fffacad7-5642-4ab3-9c50-4453c1f1352b" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_EvangelizeImmune_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h310da6d3gc4f7g4f31gbb33g0ca3cc840e22" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_41" />
+        <field name="UUID" type="IdTableFieldDefinition" value="afeea0d7-587d-4bfb-bc9b-60427c84f23c" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_BattlePrayerImmune_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2e597ad9g42b5g40c5g89d4g354cf71dd28e" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_42" />
+        <field name="UUID" type="IdTableFieldDefinition" value="19c74b0e-a866-4f30-ba1c-6f6a2509acb9" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_BattlePrayerLockout_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h14a54192g2cecg4300g9343g2660302eb1c6" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_122" />
+        <field name="UUID" type="IdTableFieldDefinition" value="60f5d74a-c83e-43b4-b67c-2ff6df037a29" />
+        <field name="Identifier" type="FixedStringTableFieldDefinition" value="CE_Status_SacredDefenseLockout_True" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7bd50d98g7e53g415dga185gebc09c5d3d37" version="1" />
+        <field name="ErrorDescriptionType" type="EnumerationTableFieldDefinition" value="ErrorName" enumeration_type_name="ErrorDescriptionType" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

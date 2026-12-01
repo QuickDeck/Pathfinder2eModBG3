@@ -63,9 +63,6 @@ DB_StackingBonus("STAT_BON_DAMAGE",3.0,"StatusBonusDamage3",(TAG)STAT_BON_3DAMAG
 DB_StackingBonus("STAT_BON_AC",1.0,"StatusBonus1AC",(TAG)STAT_BON_1AC_2d966cb7-b830-4d09-8d28-9468008eec30);
 DB_StackingBonus("STAT_BON_AC",2.0,"StatusBonus2AC",(TAG)STAT_BON_2AC_43fe05b9-0d93-474b-8d1b-5faa06787f03);
 
-DB_StackingBonus("STAT_BON_SAVES",1.0,"StatusBonus1Saves",(TAG)STAT_BON_1SAVES_1430e9a0-b6a6-4aaf-85cc-3427204846c4);
-DB_StackingBonus("STAT_BON_SAVES",2.0,"StatusBonus2Saves",(TAG)STAT_BON_2SAVES_28b8b938-40ab-4865-8b43-36585d9aacbd);
-
 DB_StackingBonus("STAT_BON_WILL",1.0,"StatusBonus1WillSaves",(TAG)STAT_BON_1WILL_8a9f8135-cde2-449c-b77c-2840ba4495a2);
 DB_StackingBonus("STAT_BON_WILL",2.0,"StatusBonus2WillSaves",(TAG)STAT_BON_2WILL_62796e8a-b8b9-4995-b6d3-5b58a8458a2a);
 
@@ -187,6 +184,16 @@ DB_StackingBonus("STAT_PEN_PERC",3.0,"StatusPenalty3Perception",(TAG)STAT_PEN_3P
 
 DB_StackingBonus("STAT_PEN_SPEEDS",5.0,"StatusPenaltySpeed05",(TAG)STAT_PEN_SPEED_05_456739d0-b834-4bb9-809b-8be3aa834f7d);
 DB_StackingBonus("STAT_PEN_SPEEDS",10.0,"StatusPenaltySpeed10",(TAG)STAT_PEN_SPEED_10_43369494-f889-4621-b828-fe2ab1f5931d);
+
+// Clumsy, Drained, Enfeebled
+DB_StackingBonus("ENFEEBLED_STACK",1.0,"ENFEEBLED",(TAG)ENFEEBLED_d55911db-fa35-49d2-bd63-56f0b663d139);
+DB_StackingBonus("ENFEEBLED_STACK",2.0,"ENFEEBLED_2",(TAG)ENFEEBLED_2_626225af-0e38-4779-b6e8-e6acd006ab05);
+DB_StackingBonus("ENFEEBLED_STACK",3.0,"ENFEEBLED_3",(TAG)ENFEEBLED_3_eb362b01-02a8-4cd8-8c7f-33f6ea772d8f);
+DB_StackingBonus("CLUMSY_STACK",1.0,"CLUMSY",(TAG)CLUMSY_ce9f54e6-65dc-4007-b76e-ea4dd90eb700);
+DB_StackingBonus("CLUMSY_STACK",2.0,"CLUMSY_2",(TAG)CLUMSY_2_8c69d40b-1d06-433e-91df-95ef9470824b);
+DB_StackingBonus("CLUMSY_STACK",3.0,"CLUMSY_3",(TAG)CLUMSY_3_9ebf2303-5fa7-4099-920a-5d5ce5d34af4);
+DB_StackingBonus("DRAINED_STACK",1.0,"DRAINED",(TAG)DRAINED_82aab920-fd06-49cf-8735-30b71f37e4c8);
+DB_StackingBonus("DRAINED_STACK",2.0,"DRAINED_2",(TAG)DRAINED_2_90f86544-b7dc-42a8-a1ed-0ed729994632);
 
 //Resistance
 DB_ExpectedResistance("",(CHARACTER)NULL_00000000-0000-0000-0000-000000000000,1);
@@ -333,6 +340,7 @@ DB_IntrinsicResistance("Necrotic","NecResist_5",5);
 DB_IntrinsicResistance("Necrotic","NecResist_10",10);
 DB_IntrinsicResistance("Poison","PoiResist_3",3);
 DB_IntrinsicResistance("Poison","PoiResist_5",5);
+DB_IntrinsicResistance("Poison","PoiResist_8",8);
 DB_IntrinsicResistance("Poison","PoiResist_10",10);
 DB_IntrinsicResistance("Psychic","PsyResist_3",3);
 DB_IntrinsicResistance("Psychic","PsyResist_5",5);
@@ -500,6 +508,8 @@ DB_ResistValue("Piercing","MAG_BLADE_WARD",5);
 DB_ResistValue("Bludgeoning","MAG_MONK_MOUNTAIN_BLADE_WARD",5);
 DB_ResistValue("Slashing","MAG_MONK_MOUNTAIN_BLADE_WARD",5);
 DB_ResistValue("Piercing","MAG_MONK_MOUNTAIN_BLADE_WARD",5);
+//PF2e
+DB_WeakValue("Fire","SPOREBACK_FROG_WEAKNESS",4);
 KBSECTION
 //REGION Automatically set and clear statuses based on tags
 
@@ -912,6 +922,34 @@ THEN
 PROC_SubtractResistance(_Type,_Char,_InputValue);
 
 //END_REGION
+
+//END_REGION
+
+//REGION Drained decreases by 1 after each long rest
+
+IF
+LongRestFinished()
+AND
+DB_Players((CHARACTER)_Char)
+THEN
+PROC_PF2_ReduceDrained(_Char);
+
+PROC
+PROC_PF2_ReduceDrained((CHARACTER)_Char)
+AND
+HasActiveStatus(_Char, "DRAINED_APPLY", 1)
+AND
+HasActiveStatus(_Char, "DRAINED_2_APPLY", 0)
+THEN
+RemoveStatus(_Char, "DRAINED_APPLY");
+
+PROC
+PROC_PF2_ReduceDrained((CHARACTER)_Char)
+AND
+HasActiveStatus(_Char, "DRAINED_2_APPLY", 1)
+THEN
+RemoveStatus(_Char, "DRAINED_2_APPLY");
+ApplyStatus(_Char, "DRAINED_APPLY", -1.0, 1);
 
 //END_REGION
 EXITSECTION

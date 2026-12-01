@@ -13,7 +13,7 @@ function AutoStride()
 end
 
 function QuickenedStride()
-	return HasStatus('HASTE_ATTACK') | HasStatus('HASTE_ATTACK_EMERGENCY') | HasStatus('LOOSE_TIMES_ACTION')
+	return HasAnyStatus({'HASTE_ATTACK','TAD_MIND_SANCTUARY_HASTE_ATTACK','LOOSE_TIMES_ACTION'})
 end
 
 -- Can~Step into Difficult Terrain
@@ -42,11 +42,19 @@ function HasAnyMovementStatus(entity)
 end
 
 function StrideCostSpellCheck()
-	return SpellCategoryIs(SpellCategory.Dash) | HasUseCosts('Movement',true) | (HasUseCosts('Stride',true) & ~SpellTypeIs(SpellType.Rush))
+	return ~(QuickenedStride() & (SpellId('Shout_Dash')|SpellId('Shout_Dash_NPC'))) & ( SpellCategoryIs(SpellCategory.Dash) | HasUseCosts('Movement',true) | (HasUseCosts('Stride',true) & ~SpellTypeIs(SpellType.Rush)))
 end
 
 function HasteSpellCheck()
-	return ( ExtraAttackSpellCheck() | SpellCategoryIs(SpellCategory.Dash) | HasUseCosts('Movement',false) | HasUseCosts('Stride',false) ) & HasUseCosts('ActionPoint',true)
+	local strike = HasStringInSpellConditions('BasicUnarmedAttack') | SpellId('Target_MainHandAttack') | SpellId('Target_OffHandAttack') | SpellId('Projectile_MainHandAttack') | SpellId('Projectile_OffHandAttack') | SpellId('Throw_Throw') | SpellId('Throw_ImprovisedWeapon') | ThrowWeaponSpell()
+	local stride = SpellId('Shout_Dash') | SpellId('Shout_Dash_NPC')
+	return ( strike | stride )
+end
+
+function LooseTimesArrowSpellCheck()
+	local step = SpellId('Shout_Disengage')
+	local stride = SpellId('Shout_Dash') | SpellId('Shout_Dash_NPC')
+	return ( step | stride )
 end
 
 --Chance of a crit on an opportunity attack
@@ -252,16 +260,17 @@ function CalculateMAP()
 end
 
 function AgileMAP()
-	return HasWeaponProperty(WeaponProperties.Light, context.AttackWeapon) | AgileUnarmedSpell() | AgileThrowSpell()
+	return HasWeaponProperty(WeaponProperties.Light, context.AttackWeapon) | HasStringInSpellConditions('AgileSpell') | AgileThrowSpell()
 end
 
-function AgileUnarmedSpell()
-	local standard = SpellId('Target_UnarmedAttack') | SpellId('Target_BasicFist') | SpellId('Target_IronFist') | SpellId('Target_EscapeGrapple_UnarmedAttack')
-	local animal_instinct = SpellId('Target_AnimalSecondarySlashing') | SpellId('Target_AnimalSecondaryFrog')
-	local monk = SpellId('Target_CraneWing') | SpellId('Target_TigerClaw') | SpellId('Target_CobraFang') | SpellId('Target_WolfJaw') | SpellId('Target_ClingingShadowStance') | SpellId('Target_IronSweep') | SpellId('Target_WindCrash')
-	local witch = SpellId('Target_EldritchNails') | SpellId('Target_LivingHair') | SpellId('Target_SympatheticStrike_Nails') | SpellId('Target_SympatheticStrike_Hair')
+function AgileSpell()
+	-- local standard = SpellId('Target_UnarmedAttack') | SpellId('Target_BasicFist') | SpellId('Target_IronFist') | SpellId('Target_EscapeGrapple_UnarmedAttack')
+	-- local animal_instinct = SpellId('Target_AnimalSecondarySlashing') | SpellId('Target_AnimalSecondaryFrog')
+	-- local monk = SpellId('Target_CraneWing') | SpellId('Target_TigerClaw') | SpellId('Target_CobraFang') | SpellId('Target_WolfJaw') | SpellId('Target_ClingingShadowStance') | SpellId('Target_IronSweep') | SpellId('Target_WindCrash')
+	-- local witch = SpellId('Target_EldritchNails') | SpellId('Target_LivingHair') | SpellId('Target_SympatheticStrike_Nails') | SpellId('Target_SympatheticStrike_Hair')
 	
-	return standard | animal_instinct | monk | witch
+	-- return standard | animal_instinct | monk | witch
+	return ConditionResult(true)
 end
 
 function AgileThrowSpell()
@@ -320,6 +329,22 @@ function AttackSpell()
 	return ConditionResult(true)
 end
 
+function SpellIgnoresRestrained()
+	-- Spells with this flag can be cast while restrained (mostly escape variants).
+	return ConditionResult(true)
+end
+
+function EscapeHoldTarget()
+	-- Grab/restrain store a status source, so pair victim -> holder.
+	-- Vanilla garrote/ensnare do not (no TickingWithSource), so source-paired
+	-- HasAnyStatus always fails and the UI shows CE_Status_GRABBED_False.
+	local grabbed = HasAnyStatus({'GRABBED','RESTRAINED_2E'}, {}, {}, context.Source, context.Target)
+	local garroted = HasAnyStatus({'GARROTE_TARGET','GARROTE_TARGET_HUMANOID','GARROTE_TARGET_RESTRAINED','MAG_GARROTE_TARGET','MAG_GARROTE_TARGET_HUMANOID'}, {}, {}, context.Source)
+	local garroting = HasAnyStatus({'GARROTE_SOURCE','GARROTE_SOURCE_HUMANOID','MAG_GARROTE_SOURCE'}, {}, {}, context.Target)
+	local snared = HasAnyStatus({'ENSNARED','ENSNARING_STRIKE','ENSNARING_STRIKE_2','ENSNARING_STRIKE_3','BOLA','NET'}, {}, {}, context.Source)
+	return ConditionResult((grabbed | (garroted & garroting) | snared).Result)
+end
+
 -- Weapons
 
 function WeaponDieSizeNum(num)
@@ -334,7 +359,7 @@ end
 --Barbarian
 
 function RageSpell()
-	return SpellId('Shout_Rage') | SpellId('Shout_AnimalRage') | SpellId('Shout_FuryRage') | SpellId('Shout_BludgeoningDragonRage') | SpellId('Shout_PoisonDragonRage') | SpellId('Shout_FireDragonRage') | SpellId('Shout_ForceDragonRage') | SpellId('Shout_PsychicDragonRage') | SpellId('Shout_GiantRage') | SpellId('Shout_Rage_Fire') | SpellId('Shout_Rage_Water') | SpellId('Shout_Rage_Air')| SpellId('Shout_Rage_Earth')| SpellId('Shout_Rage_Wood') | SpellId('Shout_Rage_Metal') | SpellId('Shout_Rage_') | SpellId('Shout_Rage_Frenzy') | SpellId('Shout_Rage_Totem_Bear') | SpellId('Shout_Rage_Boar') | SpellId('Shout_RadiantDragonRage')
+	return SpellId('Shout_Rage') | SpellId('Shout_AnimalRage') | SpellId('Shout_FuryRage') | SpellId('Shout_BludgeoningDragonRage') | SpellId('Shout_PoisonDragonRage') | SpellId('Shout_FireDragonRage') | SpellId('Shout_ForceDragonRage') | SpellId('Shout_PsychicDragonRage') | SpellId('Shout_GiantRage') | SpellId('Shout_Rage_Fire') | SpellId('Shout_Rage_Water') | SpellId('Shout_Rage_Air')| SpellId('Shout_Rage_Earth')| SpellId('Shout_Rage_Wood') | SpellId('Shout_Rage_Metal') | SpellId('Shout_Rage_') | SpellId('Shout_Rage_Frenzy') | SpellId('Shout_Rage_Totem_Bear') | SpellId('Shout_Rage_Boar') | SpellId('Shout_RadiantDragonRage') | SpellId('Shout_SpiritRage')
 end
 
 -- Fix for redefined armor
@@ -350,6 +375,17 @@ function HasFreeHand()
 	local offhand = (IsOffHandSlotEmpty() & ~(HasShieldEquipped()|twohand)) | (Unarmed() & HasShieldEquipped())
 	local result = (unarmed & offhand).Result
 	return ConditionResult(result,{ConditionError('FreeHand')})
+end
+
+function BothHandsFree()
+	local result = Unarmed(context.Source) | HasPassive('Block_NonUnarmedStrike',context.Source)
+	return ConditionResult(result.Result,{ConditionError('BothHandsFree')})
+end
+
+function SkillActionFreeHand(weapon_passive,stance_passive)
+	local source = context.Source
+	-- Needs a free hand, the right weapon trait, or in a melee stance
+	return HasFreeHand() | HasPassive(weapon_passive,source) | HasPassive(stance_passive,source) | HasPassive('Block_NonUnarmedStrike',source)
 end
 
 function GiantRage()
@@ -593,9 +629,9 @@ function FortitudeDC(entity)
 		item_bon = 1
 	end
 	
-	if HasAnyTags({'STAT_BON_2SAVES'},target).Result then
+	if HasAnyTags({'STAT_BON_2FORT'},target).Result then
 		stat_bon = 2
-	elseif HasAnyTags({'STAT_BON_1SAVES'},target).Result then
+	elseif HasAnyTags({'STAT_BON_1FORT'},target).Result then
 		stat_bon = 1
 	end
 	
@@ -645,9 +681,9 @@ function ReflexDC(entity)
 		item_bon = 1
 	end
 	
-	if HasAnyTags({'STAT_BON_2SAVES'},target).Result then
+	if HasAnyTags({'STAT_BON_2REFLEX'},target).Result then
 		stat_bon = 2
-	elseif HasAnyTags({'STAT_BON_1SAVES'},target).Result then
+	elseif HasAnyTags({'STAT_BON_1REFLEX'},target).Result then
 		stat_bon = 1
 	end
 	
@@ -697,9 +733,9 @@ function WillDC(entity)
 		item_bon = 1
 	end
 	
-	if HasAnyTags({'STAT_BON_2SAVES', 'STAT_BON_2WILL'},target).Result then
+	if HasAnyTags({'STAT_BON_2WILL'},target).Result then
 		stat_bon = 2
-	elseif HasAnyTags({'STAT_BON_1SAVES'},target).Result then
+	elseif HasAnyTags({'STAT_BON_1WILL'},target).Result then
 		stat_bon = 1
 	end
 	
@@ -722,7 +758,7 @@ end
 
 function DemoralizeDC()
 	local willDC = WillDC(context.Target)
-	if (LinguisticSpell(context.Target).Result or LinguisticSpell(context.Source).Result) and not (HasPassive('IntimidatingProwess',context.Source).Result or HasPassive('IntimidatingGlare',context.Source).Result) then
+	if not (LinguisticSpell(context.Target).Result and LinguisticSpell(context.Source).Result) and not (HasPassive('IntimidatingProwess',context.Source).Result or HasPassive('IntimidatingGlare',context.Source).Result) then
 		willDC = willDC + 4
 	end
 	return willDC
@@ -744,6 +780,22 @@ function ShoveCheck()
 		return ConditionResult(skillCheck.Result,{},{},skillCheck.Chance)
 	end
 	return result
+end
+
+function GrappleDC()
+	BaseDC = FortitudeDC()
+
+	if HasStatus('GREASE_COATED', context.Target).Result then
+		if HasStatus('CircumstanceBonus2FortSaves', context.Target).Result then
+			return BaseDC
+		elseif HasStatus('CircumstanceBonus1FortSaves', context.Target).Result then
+			return BaseDC + 1
+		else
+			return BaseDC + 2
+		end
+	else
+		return BaseDC
+	end
 end
 
 function GetBestSkillCheck(dc)
@@ -792,6 +844,61 @@ function GetBestSkillCheck(dc)
 	return SkillCheck(Skill[preferred_skill],dc)
 end
 
+-- PF2e Escape: Athletics, Acrobatics, or unarmed strike modifier; use the highest.
+function UnarmedStrikeModifier(source)
+	source = source or context.Source
+	local bonus = source.ProficiencyBonus + math.max(GetModifier(source.Strength), GetModifier(source.Dexterity))
+	if HasPassive('WeaponLegend', source).Result then
+		bonus = bonus + 6
+	elseif HasPassive('WeaponMaster', source).Result then
+		bonus = bonus + 4
+	elseif HasPassive('WeaponExpert', source).Result then
+		bonus = bonus + 2
+	end
+	if HasPassive('UnarmedABP_Rank2', source).Result then
+		bonus = bonus + 2
+	elseif HasPassive('UnarmedABP', source).Result and source.Level > 1 then
+		bonus = bonus + 1
+	end
+	if Tagged('STAT_BON_2ATTACK', source).Result then
+		bonus = bonus + 2
+	elseif Tagged('STAT_BON_1ATTACK', source).Result then
+		bonus = bonus + 1
+	end
+	if Tagged('STAT_PEN_2ATTACK', source).Result then
+		bonus = bonus - 2
+	elseif Tagged('STAT_PEN_1ATTACK', source).Result then
+		bonus = bonus - 1
+	end
+	-- ponytail: skips wrap/item RollBonus that only applies to unarmed attack spells; fold those in if Escape underperforms vs a fist Strike.
+	return bonus
+end
+
+function EscapeCheck(dc)
+	local source = context.Source
+	local athletics = source.GetPassiveSkill(Skill.Athletics)
+	local acrobatics = source.GetPassiveSkill(Skill.Acrobatics)
+	local unarmed = UnarmedStrikeModifier(source)
+	local skill_name = 'Athletics'
+	local skill_mod = athletics
+	if acrobatics > athletics then
+		skill_name = 'Acrobatics'
+		skill_mod = acrobatics
+	end
+	if unarmed > skill_mod then
+		-- SkillCheck cannot roll unarmed; equivalent to d20+unarmed vs original DC.
+		return SkillCheck(Skill[skill_name], dc - (unarmed - skill_mod))
+	end
+	return SkillCheck(Skill[skill_name], dc)
+end
+
+function WeaponSpec(passive)
+	return IsWeaponAttack() & IsProficientWith(context.Source, GetAttackWeapon()) & HasPassive(passive,context.Source)
+end
+function ThrownWeaponSpec(passive)
+	return SpellTypeIs(SpellType.Throw) & HasWeaponProperty(WeaponProperties.Thrown,context.HitDescription.ThrownObject) & IsProficientWith(context.Source, context.HitDescription.ThrownObject) & HasPassive(passive,context.Source)
+end
+
 function ArmorCheck()
 	local strength10 = HasPassive('Armor_Strength_10',context.Source) & ConditionResult(context.Source.Strength >= 10)
 	local strength12 = HasPassive('Armor_Strength_12',context.Source) & ConditionResult(context.Source.Strength >= 12)
@@ -810,6 +917,31 @@ function Press()
 	return HasStatus('MAP_PENALTY_2ND') | HasStatus('MAP_PENALTY_3RD')
 end
 
+-- If a Sweep combo should be started
+function SweepStart()
+	return HasAnyStatus({},{},{'SWEEP_WEAPON_MAIN','SWEEP_WEAPON_OFF','SWEEP_WEAPON_ANY'},GetAttackWeapon())
+end
+
+-- If two targets have been hit with the same Sweep
+function SweepFinish()
+	local mainhand_combo = HasStatus('SWEEP_WEAPON_MAIN', GetAttackWeapon()) & ~HasStatus('SWEEP_TARGET_MAIN',context.Target,context.Source)
+	local offhand_combo = HasStatus('SWEEP_WEAPON_OFF', GetAttackWeapon()) & ~HasStatus('SWEEP_TARGET_OFF',context.Target,context.Source)
+	return mainhand_combo | offhand_combo
+end
+
+-- If a given attack gets the Sweep bonus
+function SweepAttackBonus(weapon)
+	local target = context.Target
+	local source = context.Source
+	local weapon = weapon or GetAttackWeapon() --GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand, context.Source)
+	
+	local mainhand_combo = HasStatus('SWEEP_WEAPON_MAIN', weapon) & ~HasStatus('SWEEP_TARGET_MAIN',target,source)
+	local offhand_combo = HasStatus('SWEEP_WEAPON_OFF', weapon) &  ~HasStatus('SWEEP_TARGET_OFF',target,source)
+	local combo = mainhand_combo|offhand_combo|HasStatus('SWEEP_WEAPON_ANY', weapon)
+	
+	return HasNoTags({'CIRC_BON_1ATTACK','CIRC_BON_2ATTACK'},source) & combo
+end
+
 function ReactableSpellTooltip()
 	return (HasSpellFlag(SpellFlags.Spell) & HasSpellFlag(SpellFlags.Somatic)) | HasStringInSpellRoll('Ranged')
 end
@@ -818,11 +950,12 @@ end
 
 -- Can be part of Flurry of Blows
 function IsMonkUnarmedSpell()
-	return MonkUnarmedStrike() | MonasticWeaponry() | MonasticArcher() | FlurryOfManeuvers()
+	return HasStringInSpellConditions('BasicUnarmedAttack') | MonasticWeaponry() | MonasticArcher() | FlurryOfManeuvers()
 end
 
-function MonkUnarmedStrike()
-	return SpellId('Target_UnarmedAttack') | SpellId('Target_IronFist') | SpellId('Target_CraneWing') | SpellId('Target_TigerClaw') | SpellId('Target_CobraFang') | SpellId('Target_FallingStone') | SpellId('Target_DragonStance') | SpellId('Target_WolfJaw') | SpellId('Target_ClingingShadowStance') | SpellId('Target_IronSweep') | SpellId('Target_LashingBranch') | SpellId('Target_WindCrash')
+function BasicUnarmedAttack()
+	--return SpellId('Target_UnarmedAttack') | SpellId('Target_IronFist') | SpellId('Target_CraneWing') | SpellId('Target_TigerClaw') | SpellId('Target_CobraFang') | SpellId('Target_FallingStone') | SpellId('Target_DragonStance') | SpellId('Target_WolfJaw') | SpellId('Target_ClingingShadowStance') | SpellId('Target_IronSweep') | SpellId('Target_LashingBranch') | SpellId('Target_WindCrash')
+	return ConditionResult(true)
 end
 
 function MonasticWeaponry()
@@ -842,8 +975,14 @@ function FlurryOfManeuvers()
 	return HasPassive('FlurryOfManuevers',context.Source) & (SpellId('Target_Shove_Linked') | SpellId('Target_Grapple') | SpellId('Target_Trip') | SpellId('Target_SkillActions'))
 end
 
-function NonUnarmedStrikeCheck()
-	return HasStringInSpellRoll('WeaponAttack') | HasStringInSpellRoll('RangedUnarmedAttack') | HasStringInSpellRoll('ThrowAttack')
+-- Used by some stances to block default attacks
+function NonUnarmedStrikeCheck(stance)
+	return HasStringInSpellRoll('WeaponAttack') | HasStringInSpellRoll('RangedUnarmedAttack') | HasStringInSpellRoll('ThrowAttack') | IsDefaultFist()
+end
+
+-- So stance traits only affect special attacks
+function IsDefaultFist()
+	return SpellId('Target_UnarmedAttack') | SpellId('Target_BasicFist') | SpellId('Target_IronFist')
 end
 
 function NonBowStrikeCheck()
@@ -857,6 +996,11 @@ end
 function QiSpellsInitiate(source)
 	local source = context.Source or source
 	return (HasPassive('InnerUpheaval',source) | HasPassive('QiRush',source))
+end
+
+-- Has attacked the same creature twice and hit at least once, and has not already made a Flurry of Blows
+function StunningBlowsFinish()
+	return (IsHit() & HasStatus('StunningBlowTarget',context.Target,context.Source)) | HasStatus('StunningBlowHit',context.Target,context.Source)
 end
 
 --Ranger
@@ -907,13 +1051,15 @@ function YoungAnimal()
 end
 
 function MatureAnimal()
-	source = context.Source
-	return (HasPassive('MatureAnimalCompanion',source) | HasPassive('LoyalWarhorse',source)) & ~(HasPassive('IncredibleCompanion',source) | HasPassive('LoyalWarhorse',source))
+    source = context.Source
+    return (HasPassive('MatureAnimalCompanion',source) | HasPassive('LoyalWarhorse',source))
+        & ~(HasPassive('IncredibleCompanion',source) | HasPassive('IncredibleCompanionNimble',source) | HasPassive('IncredibleCompanionSavage',source))
 end
 
 function IncredibleAnimal()
-	source = context.Source
-	return (HasPassive('MatureAnimalCompanion',source) | HasPassive('LoyalWarhorse',source)) & (HasPassive('IncredibleCompanion',source) | HasPassive('ImposingDestrier',source))
+    source = context.Source
+    return (HasPassive('MatureAnimalCompanion',source) | HasPassive('LoyalWarhorse',source))
+        & (HasPassive('IncredibleCompanion',source) | HasPassive('IncredibleCompanionNimble',source) | HasPassive('IncredibleCompanionSavage',source))
 end
 
 function YourAnimalCompanion()
@@ -1121,7 +1267,7 @@ function SorcerousGift_Fey()
 	local r2 = IsSpellChildOrVariantFromContext('Target_BlisteringInvective_Rank2')
 	local r3 = IsSpellChildOrVariantFromContext('Target_AgonizingDespair_Rank3')
 	local r4 = IsSpellChildOrVariantFromContext('Target_Confusion_Rank4')
-	local r5 = IsSpellChildOrVariantFromContext('Target_Synesthesia')
+	local r5 = IsSpellChildOrVariantFromContext('Target_Synesthesia_Rank5')
 	local r6 = IsSpellChildOrVariantFromContext('Target_Dominate_Rank6')
 	return (r1 | r2 | r3 | r4 | r5 | r6)
 end
@@ -1131,7 +1277,7 @@ function SorcerousGift_Hag()
 	local r2 = IsSpellChildOrVariantFromContext('Target_BlisteringInvective_Rank2')
 	local r3 = IsSpellChildOrVariantFromContext('Target_Blindness_Rank3')
 	local r4 = IsSpellChildOrVariantFromContext('Target_Confusion_Rank4')
-	local r5 = IsSpellChildOrVariantFromContext('Target_Synesthesia')
+	local r5 = IsSpellChildOrVariantFromContext('Target_Synesthesia_Rank5')
 	local r6 = IsSpellChildOrVariantFromContext('Target_Dominate_Rank6')
 	return (r1 | r2 | r3 | r4 | r5 | r6)
 end
@@ -1159,7 +1305,7 @@ end
 -- Witch
 
 function OngoingMisery()
-	return HasAnyStatus({'OFF_BALANCED','Grappled','FEINT_ROUND','POISONED','Dazzled','BLINDED','CLUMSY','CLUMSY2','CLUMSY3','STUNNED1','STUNNED2','Stupefied1','Stupefied2','Stupefied4','ENFEEBLED','ENFEEBLED_2','ENFEEBLED_3'}, {}, {},context.Target)
+	return HasAnyStatus({'OFF_BALANCED','Grappled','FEINT_ROUND','POISONED','Dazzled','BLINDED','CLUMSY_APPLY','CLUMSY_2_APPLY','CLUMSY_3_APPLY','STUNNED1','STUNNED2','Stupefied1','Stupefied2','Stupefied4','ENFEEBLED_APPLY','ENFEEBLED_2_APPLY','ENFEEBLED_3_APPLY'}, {}, {},context.Target)
 end
 
 function OwnerCanSustain(status)
@@ -1412,7 +1558,13 @@ end
 -- Critical hits for non-attack spells
 
 function SaveCrit(save_type)
-	local total, difficulty = LastConditionRollValues(ConditionRollType.ConditionSavingThrow)
+	local total, difficulty, natural = LastConditionRollValues(ConditionRollType.ConditionSavingThrow)
+	if natural == 1 then
+		total = total - 10
+	end
+	if natural == 20 then
+		total = total + 10
+	end
 	local thresholdtotal = 10 + total
 	
 	if difficulty >= thresholdtotal then
@@ -1422,7 +1574,13 @@ function SaveCrit(save_type)
 end
 
 function SaveCritMiss(save_type)
-	local total, difficulty = LastConditionRollValues(ConditionRollType.ConditionSavingThrow)
+	local total, difficulty, natural = LastConditionRollValues(ConditionRollType.ConditionSavingThrow)
+	if natural == 1 then
+		total = total - 10
+	end
+	if natural == 20 then
+		total = total + 10
+	end
 	local thresholdtotal = total - 10
 	
 	-- Basic critical conversion prevents damage on a miss
@@ -1430,9 +1588,9 @@ function SaveCritMiss(save_type)
 		local target = context.Target
 		if save_type == 'Fort' and (HasPassive('CritConvert_Juggernaut',target) | HasPassive('PathToPerfectionFort',target)).Result then
 				return ConditionResult(true)
-			elseif save_type == 'Reflex' and (HasPassive('CritConvert_Evasion',target) | HasPassive('PathToPerfectionFort',target) | HasPassive('PathToPerfectionWill',target)).Result then
+			elseif save_type == 'Reflex' and (HasPassive('CritConvert_Evasion',target) | HasPassive('PathToPerfectionRef',target)).Result then
 				return ConditionResult(true)
-			elseif save_type == 'Fear' and (HasPassive('CritConvert_Bravery',target) | HasPassive('CritConvert_Resolve',target) | HasPassive('PathToPerfectionWill',target)).Result then
+			elseif save_type == 'Fear' and (HasPassive('CritConvert_Bravery',target) | HasPassive('Halfling_Brave',target) | HasPassive('CritConvert_Resolve',target) | HasPassive('PathToPerfectionWill',target)).Result then
 				return ConditionResult(true)
 			elseif save_type == 'Will' and (HasPassive('CritConvert_Resolve',target) | HasPassive('PathToPerfectionWill',target)).Result then
 				return ConditionResult(true)
@@ -1444,8 +1602,27 @@ function SaveCritMiss(save_type)
 	return ConditionResult(false)
 end
 
+-- Dehydrate treats DC as 10 higher for water and plant creatures.
+function DehydrateDC(target,source)
+	target = target or context.Target
+	source = source or context.Source
+	dc = SourceSpellDC(10,source)
+	
+	if HasAnyTags({'CHASM_IMMUNE_SWIM','PLANT'},target) then
+		dc = dc + 10
+	end
+
+	return dc
+end
+
 function SkillCrit()
-	local total, difficulty = LastConditionRollValues(ConditionRollType.ConditionSkillCheck)
+	local total, difficulty, natural = LastConditionRollValues(ConditionRollType.ConditionSkillCheck)
+	if natural == 1 then
+		total = total - 10
+	end
+	if natural == 20 then
+		total = total + 10
+	end
 	local thresholdtotal = total - 10
 	
 	if difficulty <= thresholdtotal then
@@ -1455,7 +1632,13 @@ function SkillCrit()
 end
 
 function SkillCritMiss()
-	local total, difficulty = LastConditionRollValues(ConditionRollType.ConditionSkillCheck)
+	local total, difficulty, natural = LastConditionRollValues(ConditionRollType.ConditionSkillCheck)
+	if natural == 1 then
+		total = total - 10
+	end
+	if natural == 20 then
+		total = total + 10
+	end
 	local thresholdtotal = 10 + total
 	
 	if difficulty > thresholdtotal then
@@ -1469,39 +1652,127 @@ function LastConditionRollValues(conditionRollType)
 		conditionRoll = context.HitDescription.GetLastConditionRoll(conditionRollType)
 	catch e then
 		if ls.CheckType(e, ls.error.UnsupportedAttributeType) or ls.CheckType(e, ls.error.NotFound) then
-			return 10, 10
+			return 10, 10, 10
 		else
-			return 10, 10
+			return 10, 10, 10
 		end
 	end
-	return conditionRoll.Total, conditionRoll.Difficulty
+	return conditionRoll.Total, conditionRoll.Difficulty, conditionRoll.NaturalRoll
+end
+
+function IsWeaponDamageDieTwoHand(weapon)
+	local owner = GetOwner(weapon)
+	
+	return HasWeaponProperty(WeaponProperties.Versatile, weapon) & ~(DualWielder(owner) | HasShieldEquipped(owner))
 end
 
 function IsWeaponDamageDieD4(weapon)
-	local weapon = weapon or context.Source
-	local owner = GetOwner(weapon)
-	return IsWeaponOfProficiencyGroup('Daggers|Sickles', weapon) | (IsWeaponOfProficiencyGroup('Quarterstaffs', weapon) & (DualWielder(owner) | HasShieldEquipped(owner)))
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	--return IsWeaponOfProficiencyGroup('Daggers|Sickles', weapon) | (IsWeaponOfProficiencyGroup('Quarterstaffs', weapon) & (DualWielder(owner) | HasShieldEquipped(owner)))
+	
+	local base = Tagged('WPN_D4',weapon)
+	local bigger_twohand = HasAnyTags({'WPN_D6_TWOHAND','WPN_D8_TWOHAND','WPN_D10_TWOHAND','WPN_D12_TWOHAND'},weapon) & IsWeaponDamageDieTwoHand(weapon)
+	
+	return base & ~bigger_twohand
 end
 
 function IsWeaponDamageDieD6(weapon)
-	local weapon = weapon or context.Source
-	return IsWeaponOfProficiencyGroup('Clubs|Flails|LightHammers|Maces|Morningstars|HandCrossbows|Javelins|Warpicks|Rapiers|Shortbows|Shortswords|Spears|Handaxes|Scimitars', weapon)
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	--return IsWeaponOfProficiencyGroup('Clubs|Flails|LightHammers|Maces|Morningstars|HandCrossbows|Javelins|Warpicks|Rapiers|Shortbows|Shortswords|Spears|Handaxes|Scimitars', weapon)
+	
+	local base = Tagged('WPN_D6',weapon)
+	local twohand = Tagged('WPN_D6_TWOHAND',weapon) & IsWeaponDamageDieTwoHand(weapon)
+	local bigger_twohand = HasAnyTags({'WPN_D8_TWOHAND','WPN_D10_TWOHAND','WPN_D12_TWOHAND'},weapon) & IsWeaponDamageDieTwoHand(weapon)
+	
+	return ( base | twohand ) & ~bigger_twohand
 end
 
 function IsWeaponDamageDieD8(weapon)
-	local weapon = weapon or context.Source
-	local owner = GetOwner(weapon)
-	return IsWeaponOfProficiencyGroup('Greatclubs|Warhammers|LightCrossbows|Longbows|Tridents|Battleaxes|Glaives|Longswords', weapon) | (IsWeaponOfProficiencyGroup('Quarterstaffs', weapon) & ~(DualWielder(owner) | HasShieldEquipped(owner)))
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	--return IsWeaponOfProficiencyGroup('Greatclubs|Warhammers|LightCrossbows|Longbows|Tridents|Battleaxes|Glaives|Longswords', weapon) | (IsWeaponOfProficiencyGroup('Quarterstaffs', weapon) & ~(DualWielder(owner) | HasShieldEquipped(owner)))
+	
+	local base = Tagged('WPN_D8',weapon)
+	local twohand = Tagged('WPN_D8_TWOHAND',weapon) & IsWeaponDamageDieTwoHand(weapon)
+	local bigger_twohand = HasAnyTags({'WPN_D10_TWOHAND','WPN_D12_TWOHAND'},weapon) & IsWeaponDamageDieTwoHand(weapon)
+	
+	return ( base | twohand ) & ~bigger_twohand
 end
 
 function IsWeaponDamageDieD10(weapon)
-	local weapon = weapon or context.Source
-	return IsWeaponOfProficiencyGroup('HeavyCrossbows|Halberds|Pikes', weapon)
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	--return IsWeaponOfProficiencyGroup('HeavyCrossbows|Halberds|Pikes', weapon)
+	
+	local base = Tagged('WPN_D10',weapon)
+	local twohand = Tagged('WPN_D10_TWOHAND',weapon) & IsWeaponDamageDieTwoHand(weapon)
+	local bigger_twohand = Tagged('WPN_D12_TWOHAND',weapon) & IsWeaponDamageDieTwoHand(weapon)
+	
+	return ( base | twohand ) & ~bigger_twohand
 end
 
 function IsWeaponDamageDieD12(weapon)
-	local weapon = weapon or context.Source
-	return IsWeaponOfProficiencyGroup('Mauls|Greataxes|Greatswords', weapon)
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	--return IsWeaponOfProficiencyGroup('Mauls|Greataxes|Greatswords', weapon)
+	
+	return Tagged('WPN_D12',weapon) | ( Tagged('WPN_D12_TWOHAND',weapon) & IsWeaponDamageDieTwoHand(weapon) )
+end
+
+function HasWeaponDamageDice1(weapon)
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	
+	return HasNoTags({'WPN_RUNE_STRIKING','WPN_RUNE_STRIKING_GREATER'},weapon)
+end
+
+function HasWeaponDamageDice2(weapon)
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	
+	return Tagged('WPN_RUNE_STRIKING',weapon) & ~Tagged('WPN_RUNE_STRIKING_GREATER',weapon)
+end
+
+function HasWeaponDamageDice3(weapon)
+	local weapon = weapon or GetAttackWeapon(context.Source)
+	
+	return Tagged('WPN_RUNE_STRIKING_GREATER',weapon)
+end
+
+function WouldBeCriticalHit()
+	-- ponytail: engine nat-20 sets RollCritical before CheckCriticalTen can see +10; IsCritical covers guaranteed crits.
+	if context.InterruptedRoll ~= nil and context.InterruptedRoll.RollCritical == RollCritical.Success then
+		return ConditionResult(true)
+	end
+	return CheckCriticalTen(10) | IsCritical()
+end
+
+function GreaterFortificationSucceeded()
+	local roll = math.ceil(GetStatusDuration("GREATER_FORTIFICATION_ROLL", context.Observer))
+	return ConditionResult(roll >= 14)
+end
+
+-- ponytail: OnPostRoll CriticalHit Never is too late; SetRoll demotes like Mirror Image. Ceiling: KeepHit only covers the nat-20 exact-hit clamp.
+function FortificationDesiredFace()
+	local roll = context.InterruptedRoll
+	local mods = roll.Total - roll.NaturalRoll
+	local desired = roll.Difficulty - mods
+	if desired > 19 then
+		desired = 19
+	elseif desired < 2 then
+		desired = 2
+	end
+	return desired
+end
+
+function FortificationSetRoll(n)
+	if context.InterruptedRoll == nil then
+		return ConditionResult(false)
+	end
+	return ConditionResult(FortificationDesiredFace() == n)
+end
+
+function FortificationKeepHit()
+	if context.InterruptedRoll == nil then
+		return ConditionResult(false)
+	end
+	local mods = context.InterruptedRoll.Total - context.InterruptedRoll.NaturalRoll
+	return ConditionResult((context.InterruptedRoll.Difficulty - mods) > 19)
 end
 
 function CheckCriticalTen(max, entity)
@@ -1554,6 +1825,11 @@ end
 
 function SkillCheckStatusDuration()
 	return math.ceil(GetStatusDuration("SKILL_CHECK_DC"))
+end
+
+function GetDCStatusDuration(skill, target)
+	target = target or context.Source
+	return math.ceil(GetStatusDuration(skill, target))
 end
 
 function IsIntelligent(entity)
@@ -1791,7 +2067,7 @@ function CounterPerformanceCrit()
 end
 
 function RestrainedBlockSpells()
-	local r1 = ~(SpellId('Target_EscapeGrapple_Athletics') | SpellId('Target_EscapeGrapple_Acrobatics') | SpellId('Target_EscapeGrapple_UnarmedAttack'))
+	local r1 = ~HasStringInSpellConditions('SpellIgnoresRestrained')
 	local r2 = HasStringInSpellRoll('Attack')
 	local r3 = HasSpellFlag(SpellFlags.Somatic)
 	local r4 = HasStringInSpellConditions('AttackSpell')
@@ -1864,7 +2140,7 @@ function Attack2e(attackType, adv, dis, source, sourcePos, target, targetPos)
 		attack = Attack(attackType)
 	end
 	local realChance = attack.Chance
-	if HasStatus('HIDDEN_NPC', context.Target).Result then
+	if IsHiddenFromAttacker(context.Target, context.Source).Result or IsBlindedViewer(context.Source).Result then
 		realChance = realChance * 0.5
 	elseif IsConcealedTo(context.Target, context.Source, false).Result then
 		realChance = realChance * 0.8
@@ -1885,7 +2161,13 @@ function HasMovableSpellInRange(status, range)
 			end
 		end
 	end
-	return ConditionResult(result, {ConditionError("MovableSpellRange")})
+	-- Also checks if the caster has the status, as they are not their own ally.
+	if HasStatus(status, context.Source, context.Source).Result then
+		if DistanceToEntityHitBounds(context.TargetPosition,context.Source) <= range then
+			result = true
+		end
+	end
+	return ConditionResult(result, {ConditionError("MovableSpellRange")}, {ConditionError("NoMovableSpellRange")})
 end
 
 function InitiativeBase(equals)
@@ -1909,4 +2191,133 @@ function MovableSpellDC(status)
 		end
 	end
 	return 14
+end
+
+function InitiativeBase(equals)
+	return ConditionResult((context.Source.Perception - GetModifier(context.Source.Dexterity)) == equals)
+end
+
+function InitiativeBaseLT(lessThan)
+	return ConditionResult((context.Source.Perception - GetModifier(context.Source.Dexterity)) < lessThan)
+end
+
+function InitiativeBaseGT(greaterThan)
+	return ConditionResult((context.Source.Perception - GetModifier(context.Source.Dexterity)) > greaterThan)
+end
+
+function InitiativeSneak(equals)
+	return ConditionResult((context.Source.Stealth - context.Source.Perception) == equals)
+end
+
+function InitiativeSneakLT(lessThan)
+	return ConditionResult((context.Source.Stealth - context.Source.Perception) < lessThan)
+end
+
+function InitiativeSneakGT(greaterThan)
+	return ConditionResult((context.Source.Stealth - context.Source.Perception) > greaterThan)
+end
+
+function PreferredSaveForTarget(DC, fortitude, reflex, will)
+	target = context.Target
+	local fortitudeScore = FortitudeDC(target)
+	if HasPassive('CritConvert_Juggernaut', target) then
+		fortitudeScore = fortitudeScore + 3
+	end
+	if not fortitude then
+		fortitudeScore = fortitudeScore - 20
+	end
+
+	local reflexScore = ReflexDC(target)
+	if HasPassive('CritConvert_Evasion', target) then
+		reflexScore = reflexScore + 3
+	end
+	if not reflex then
+		reflexScore = reflexScore - 20
+	end
+
+	local willScore = WillDC(target)
+	if HasPassive('CritConvert_Resolve', target) then
+		willScore = willScore + 3
+	end
+	if not will then
+		willScore = willScore - 20
+	end
+
+	if (reflexScore >= willScore) and (reflexScore >= fortitudeScore) then
+		return SavingThrow(Ability.Dexterity, DC)
+	end
+	if (fortitudeScore >= willScore) and (fortitudeScore >= reflexScore) then
+		return SavingThrow(Ability.Constitution, DC)
+	end
+	if (willScore >= reflexScore) and (willScore >= fortitudeScore) then
+		return SavingThrow(Ability.Wisdom, DC)
+	end
+end
+
+function FieldOfRazorsDamage(damageType)
+	if (damageType == DamageType.Slashing
+		or damageType == DamageType.Piercing
+	) then
+		return ConditionResult(true)
+	end
+	return ConditionResult(false)
+end
+
+function HasXAlliesWithinRange(distance, target, source, number)
+    distance = distance or 2.0
+    target = target or context.Target
+    source = source or context.Source
+    number = number or 2
+    count = 0
+
+    local allies = GetAlliesWithinRange(distance, target, source)
+    if allies ~= nil then
+        for _, entity in ipairs(allies.Allies) do
+        	count = count + 1
+        end
+    end
+
+    if count >= number then
+    	return ConditionResult(true)
+    end
+
+    return ConditionResult(false)
+end
+
+function ThunderstrikeDC(target)
+	target = target or context.Target
+	DC = SourceSpellDC()
+
+	if HasMetalArmor(context.Target).Result or IsMetalCharacter(context.Target).Result then
+		if not HasAnyTags({'CIRC_PEN_1REFLEX','CIRC_PEN_2REFLEX','CIRC_PEN_3REFLEX'}, target).Result then
+			DC = DC + 1
+		end
+	end
+
+	return DC
+end
+
+function SacredBeastsGodsCheck(type)
+	local lists = { ["Piercing"] = {'BAHAMUT', 'BHAAL', 'KELEMVOR', 'LADUGUER', 'LOLTH', 'MIELIKKI', 'MYRKUL', 'OGHMA', 'SELUNE', 'SHAR', 'TALOS', 'DRUID'}, ["Slashing"] = {'BANE', 'GRUUMSH', 'TEMPUS', 'TIAMAT', 'TYR', 'UMBERLEE_PRIESTEST', 'VLAAKITH'}, ["Bludgeoning"] = {'CORELLONLARETHIAN', 'EILISTRAEE', 'GARLGLITTERGOLD', 'HELM', 'ILMATER', 'LATHANDER', 'MORADIN', 'MYSTRA', 'TYMORA', 'YONDALLA'}}
+
+	return HasAnyTags(lists[type], context.Source)
+end
+
+-- PF2e Sanctuary: the DC comes from whoever cast it (the cause of the
+-- SANCTUARY status), found among the warded creature and its nearby allies.
+function SanctuaryDC(warded)
+	warded = warded or context.Observer
+	local caster = warded
+	if not HasStatus('SANCTUARY', warded, warded).Result then
+		local allies = GetAlliesWithinRange(50, warded, warded)
+		if allies ~= nil and allies.Allies ~= nil then
+			for _, ally in ipairs(allies.Allies) do
+				if HasStatus('SANCTUARY', warded, ally).Result then
+					caster = ally
+					break
+				end
+			end
+		end
+	end
+	return math.max(CalculateSpellDC(Ability.Wisdom, caster), CalculateSpellDC(Ability.Intelligence, caster), CalculateSpellDC(Ability.Charisma, caster))
 end

@@ -17,5 +17,181 @@
         <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h56e0d8d9g2ca1g966cgcba6g6c56f69e506a" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_2" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a30a6775-be46-4e53-8a95-86a236cdd549" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="BlazingBolt" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h3c997e8cgbde1g55fcgd7b4g4ac92fa7b195" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_3" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d8e4eb3b-b6d1-4355-993e-4f9dce28922a" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Additional Damage Two Types Two Levels" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h7c823963ga761g2873g929bgfa1a2fa6500f" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_4" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c48ed1a5-e4eb-4844-8f6e-638e8da6c65d" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="SummonLevel" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h0b88ec08gb78egbb57g505ega7dfa3cf26cd" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_5" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f2e89acd-ecac-48a4-9d4b-bd2eaf1a6184" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Sleep" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h2aa45d2cgc24eg9b69g51a0gc83c664c7bba" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_6" />
+        <field name="UUID" type="IdTableFieldDefinition" value="9c052f5f-c976-48e7-8d6f-55e0da75ac40" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="FearUpcast" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h704271d8g0dc5gb149ge25cgef1db489216e" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_7" />
+        <field name="UUID" type="IdTableFieldDefinition" value="5b0b668e-17e1-44e2-873b-976597d0424d" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="ForceBarrage" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h75f7a03bgac5cgbe70g1f9cg8d7b06d06b3d" version="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_8" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ad439e06-7978-466a-8c22-93930d1ae046" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="MysticArmor" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h110b4b24g2d4cg10a5gd267g14d0ad5a77e4" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_9" />
+        <field name="UUID" type="IdTableFieldDefinition" value="129c61c7-067e-45ec-b7b3-9038b2874dbe" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="AdditionalDamageActionChoice" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h776b96c4g2fb7g78f4g9e42g74eff14703f2" version="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_10" />
+        <field name="UUID" type="IdTableFieldDefinition" value="8fb0af1d-954d-4c13-9932-7c414d167c0e" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Dehydrate" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h46a4d390g8a2dg1101g6074g430ae2779d53" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_11" />
+        <field name="UUID" type="IdTableFieldDefinition" value="3a99d7bc-b960-458a-a441-ec9a48b9b212" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Heal" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h7eee46cbgb214g3be3gd0cag2f9d75d2001a" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_12" />
+        <field name="UUID" type="IdTableFieldDefinition" value="4f055a62-c043-4735-a64f-0e4a9c2ffaf8" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Harm" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h66781f0fg6855g3d23g47fagd7d324196f0b" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_13" />
+        <field name="UUID" type="IdTableFieldDefinition" value="24cc27b0-4a49-401b-9d96-75f71a37a2e1" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Command" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h63c2026cg8ca1g75e9g997fgfc5fa6a80234" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_14" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ba634c71-af34-46e4-bd5e-b35f779135a6" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Invisibility" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="hb14dd499g3937g330fg49b6g18c0e84e4013" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_15" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f126395e-3589-4a29-ab51-97d766ab288a" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Silence" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h13b1ed68gcb30g22a8g05d5g013e48e8ab26" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_16" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f886414b-6721-46e2-824f-6f0535576b0d" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Enlarge" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="ha0bd243fg2feeg8520gfaf8gce390a12d320" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_17" />
+        <field name="UUID" type="IdTableFieldDefinition" value="29b2f3d8-6754-4f5f-9430-424a010fc7d3" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="FungalInfestation" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="he0b12447g2218g6035g8679gcb7c85c0cd24" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_18" />
+        <field name="UUID" type="IdTableFieldDefinition" value="5a4df911-173d-4490-b29e-9797b6f75901" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Darkvision" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h2b7b0eb3g5aa0g662bg9bffga851b8578a65" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_19" />
+        <field name="UUID" type="IdTableFieldDefinition" value="7bbb79fa-02c7-4f45-a115-1d8e11b96ea0" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Additional damage (2)" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="ha489fd0bgb8a2g3f3cga6d9g647011dde5ac" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_20" />
+        <field name="UUID" type="IdTableFieldDefinition" value="7ca1b5bc-c8ae-4985-8dfc-b72719016591" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="AdditionalDamageTwoTypesXRanks" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h6e153ab9g406dg5dedg17a9g6e53d00c79c4" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_21" />
+        <field name="UUID" type="IdTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Additional damage" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h2bed361cg3650gf866gb4d8gaa9922d9379e" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_22" />
+        <field name="UUID" type="IdTableFieldDefinition" value="5f3e75ef-5efb-47a3-b6ac-1b838cbe7bc3" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Additional damage two types" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="hf282f990g69aeg6f88gf1f1ged10ff142baa" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_23" />
+        <field name="UUID" type="IdTableFieldDefinition" value="8a235821-bc03-4073-b08f-394cd29a7489" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="BlisteringInvective" />
+        <field name="Text" type="TranslatedStringTableFieldDefinition" handle="h8f23aba9g7387g7b39g7aa8gcf48ca4f876c" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

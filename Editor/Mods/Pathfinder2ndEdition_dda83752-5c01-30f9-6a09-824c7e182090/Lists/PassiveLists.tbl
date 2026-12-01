@@ -59,6 +59,13 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="43c3220b-4ee2-4c33-891a-2d400fd751eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="General Feats Level 1" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,IntimidatingGlare,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8804a4ac-d0db-485b-844c-febda35adb37" />
         <field name="Name" type="NameTableFieldDefinition" value="General Feats Level 2" />
         <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,IntimidatingGlare,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer,ArmoredStealth,IntimidatingProwess,MagicalCrafting,PowerfulLeap,SlipperyPrey" />
@@ -75,7 +82,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="78bf8f58-83d4-4ab6-82ef-ab8638a50724" />
         <field name="Name" type="NameTableFieldDefinition" value="General Feats Level 7" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,RobustHealth,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,IntimidatingGlare,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer,ArmoredStealth,IntimidatingProwess,MagicalCrafting,PowerfulLeap,SlipperyPrey,BattleCry,KipUp,SwiftSneak,TerrifiedRetreat" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,RobustHealth,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,IntimidatingGlare,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer,ArmoredStealth,IntimidatingProwess,MagicalCrafting,PowerfulLeap,SlipperyPrey,BattleCry,KipUp,SwiftSneak,TerrifiedRetreat,DisturbingKnowledge,Evangelize,AdvancedFirstAid,BattlePrayer,SacredDefense" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -96,7 +103,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="218a9472-75d8-4b85-8aba-7f9d9f628dca" />
         <field name="Name" type="NameTableFieldDefinition" value="Skill Feats Level 7" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,IntimidatingGlare,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer,ArmoredStealth,IntimidatingProwess,MagicalCrafting,PowerfulLeap,SlipperyPrey,BattleCry,KipUp,SwiftSneak,TerrifiedRetreat" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,IntimidatingGlare,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer,ArmoredStealth,IntimidatingProwess,MagicalCrafting,PowerfulLeap,SlipperyPrey,BattleCry,KipUp,SwiftSneak,TerrifiedRetreat,DisturbingKnowledge,Evangelize,AdvancedFirstAid,BattlePrayer,SacredDefense" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -313,28 +320,28 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6ebcd5ac-76b7-438c-ad9c-e8b128b36865" />
         <field name="Name" type="NameTableFieldDefinition" value="Barbarian Level 6 Elemental" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,&#xD;&#xA;Air_Breakpoint,AerialBoomerang,AirCushion,FourWinds,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,&#xD;&#xA;Wood_Breakpoint,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,&#xD;&#xA;Metal_Breakpoint,MagneticPinions,MetalCarapace,Shardstrike" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalExplosion,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,&#xD;&#xA;Air_Breakpoint,AerialBoomerang,AirCushion,FourWinds,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,&#xD;&#xA;Wood_Breakpoint,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,&#xD;&#xA;Metal_Breakpoint,MagneticPinions,MetalCarapace,Shardstrike" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="e6008c5d-e80b-4f9f-8215-4bc09c3c959d" />
         <field name="Name" type="NameTableFieldDefinition" value="Barbarian Level 8 Elemental" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ImprovedElementalBlast,&#xD;&#xA;DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,BlazingWave,ThermalNimbus,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,WinterSleet,&#xD;&#xA;Air_Breakpoint,AerialBoomerang,AirCushion,FourWinds,AirShroud,LightningDash,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,CalcifyingSand,Igneogenesis,&#xD;&#xA;Wood_Breakpoint,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,TumblingLumber,RavelOfThorns,&#xD;&#xA;Metal_Breakpoint,MagneticPinions,MetalCarapace,Shardstrike" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalExplosion,ImprovedElementalBlast,&#xD;&#xA;DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,BlazingWave,ThermalNimbus,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,WinterSleet,&#xD;&#xA;Air_Breakpoint,AerialBoomerang,AirCushion,FourWinds,AirShroud,LightningDash,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,CalcifyingSand,Igneogenesis,&#xD;&#xA;Wood_Breakpoint,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,TumblingLumber,RavelOfThorns,&#xD;&#xA;Metal_Breakpoint,MagneticPinions,MetalCarapace,Shardstrike" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="25a6aa68-3959-4f96-9c78-20df42c76495" />
         <field name="Name" type="NameTableFieldDefinition" value="Barbarian Level 10 Elemental" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,FuriousSprint,Knockback,TangleOfBattle,&#xD;&#xA;ImprovedElementalBlast,&#xD;&#xA;DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,BlazingWave,ThermalNimbus,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,WinterSleet,&#xD;&#xA;Air_Breakpoint,AerialBoomerang,AirCushion,FourWinds,AirShroud,LightningDash,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,CalcifyingSand,Igneogenesis,&#xD;&#xA;Wood_Breakpoint,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,TumblingLumber,RavelOfThorns,&#xD;&#xA;Metal_Breakpoint,MagneticPinions,MetalCarapace,Shardstrike,&#xD;&#xA;Composite_Breakpoint,WhirlingGrindstone" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalExplosion,FuriousSprint,Knockback,TangleOfBattle,&#xD;&#xA;ImprovedElementalBlast,&#xD;&#xA;DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,BlazingWave,ThermalNimbus,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,WinterSleet,&#xD;&#xA;Air_Breakpoint,AerialBoomerang,AirCushion,FourWinds,AirShroud,LightningDash,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,CalcifyingSand,Igneogenesis,&#xD;&#xA;Wood_Breakpoint,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,TumblingLumber,RavelOfThorns,&#xD;&#xA;Metal_Breakpoint,MagneticPinions,MetalCarapace,Shardstrike,&#xD;&#xA;Composite_Breakpoint,WhirlingGrindstone" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b17e2e63-8282-4d9f-903d-4eb277f5d3eb" />
         <field name="Name" type="NameTableFieldDefinition" value="Barbarian Level 12 Elemental" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,SpellExpert,&#xD;&#xA;EmbraceThePain,FuriousGrab,UnbalancingSweep,FuriousSprint,Knockback,TangleOfBattle,&#xD;&#xA;ImprovedElementalBlast,&#xD;&#xA;DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,BlazingWave,LavaLeap,ThermalNimbus,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,WinterSleet,&#xD;&#xA;Air_Breakpoint,FlingingUpdraft,AerialBoomerang,AirCushion,FourWinds,AirShroud,LightningDash,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,CalcifyingSand,Igneogenesis,&#xD;&#xA;Wood_Breakpoint,DashOfHerbs,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,TumblingLumber,RavelOfThorns,&#xD;&#xA;Metal_Breakpoint,LightningRod,MagneticPinions,MetalCarapace,Shardstrike,RainOfRust,&#xD;&#xA;Composite_Breakpoint,ElementalArtillery,WhirlingGrindstone,MoltenWire" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalExplosion,SpellExpert,&#xD;&#xA;EmbraceThePain,FuriousGrab,UnbalancingSweep,FuriousSprint,Knockback,TangleOfBattle,&#xD;&#xA;ImprovedElementalBlast,&#xD;&#xA;DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,&#xD;&#xA;Familiar,VersatileBlasts,WeaponInfusion,&#xD;&#xA;AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge,&#xD;&#xA;Fire_Breakpoint,BurningJet,EternalTorch,FlyingFlame,ScorchingColumn,BlazingWave,LavaLeap,ThermalNimbus,&#xD;&#xA;Water_Breakpoint,DeflectingWave,OceansBalm,TidalHands,WintersClutch,WinterSleet,&#xD;&#xA;Air_Breakpoint,FlingingUpdraft,AerialBoomerang,AirCushion,FourWinds,AirShroud,LightningDash,&#xD;&#xA;Earth_Breakpoint,ArmorInEarth,GeologicalAttunement,SteppingStones,Tremor,CalcifyingSand,Igneogenesis,&#xD;&#xA;Wood_Breakpoint,DashOfHerbs,FreshProduce,HailOfSplinters,HardwoodArmor,ProtectorTree,TumblingLumber,RavelOfThorns,&#xD;&#xA;Metal_Breakpoint,LightningRod,MagneticPinions,MetalCarapace,Shardstrike,RainOfRust,&#xD;&#xA;Composite_Breakpoint,ElementalArtillery,WhirlingGrindstone,MoltenWire" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -369,28 +376,28 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="adc8d12e-279e-497a-9ec9-119ddc4555e1" />
         <field name="Name" type="NameTableFieldDefinition" value="Monk Level 6 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,WhirlingThrow,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="594f5627-3933-416e-8124-634f90d72197" />
         <field name="Name" type="NameTableFieldDefinition" value="Monk Level 8 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,MixedManuever,PinningFire,ProjectileSnatching,TangledForestStance,WallRun,WildWindsInitiate,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,MixedManuever,PinningFire,ProjectileSnatching,TangledForestStance,WallRun,WildWindsInitiate,WhirlingThrow,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8c2c1527-3a3d-4382-8fe2-8c804cb74a3a" />
         <field name="Name" type="NameTableFieldDefinition" value="Monk Level 10 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,CobraEnvenom,PrevailingPosition,WindJump,WindingFlow,MixedManuever,PinningFire,ProjectileSnatching,TangledForestStance,WallRun,WildWindsInitiate,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,CobraEnvenom,PrevailingPosition,WindJump,WindingFlow,MixedManuever,PinningFire,ProjectileSnatching,TangledForestStance,WallRun,WildWindsInitiate,WhirlingThrow,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="77b81235-6dc6-4f14-853b-c28e0ec7747e" />
         <field name="Name" type="NameTableFieldDefinition" value="Monk Level 12 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DiamondSoul,DisruptQi,DodgingRoll,ReflexiveStance,CobraEnvenom,PrevailingPosition,WindJump,WindingFlow,MixedManuever,PinningFire,ProjectileSnatching,TangledForestStance,WallRun,WildWindsInitiate,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DiamondSoul,DisruptQi,DodgingRoll,ReflexiveStance,CobraEnvenom,PrevailingPosition,WindJump,WindingFlow,MixedManuever,PinningFire,ProjectileSnatching,TangledForestStance,WallRun,WildWindsInitiate,WhirlingThrow,QiBlast,ShrinkTheSpan,CraneFlutter,DragonRoar,MountainStronghold,OneInchPunch,ReturnFire,TigerSlash,WolfDrag,CobraStance,DeflectProjectile,FlurryOfManuevers,FlyingKick,HarmonizeSelf,AttackOfOpportunity,CrushingGrab,DancingLeaf,StunningBlows,CraneStance,DragonStance,MonasticArcherStance,MonasticWeaponry,QiRush,InnerUpheaval,TigerStance,WolfStance" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -432,28 +439,28 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8f5904e8-29b2-4459-90d0-cdc7c1007781" />
         <field name="Name" type="NameTableFieldDefinition" value="Champion Level 6 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,InvigoratingMercy,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c8cc76d7-99b2-428d-b648-b349e13564ed" />
         <field name="Name" type="NameTableFieldDefinition" value="Champion Level 8 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,GreaterCruelty,AdvancedDomain_Air,AdvancedDomain_Cities,AdvancedDomain_Confidence,AdvancedDomain_Darkness,AdvancedDomain_Death,AdvancedDomain_Destruction,AdvancedDomain_Earth,AdvancedDomain_Fire,AdvancedDomain_Freedom,AdvancedDomain_Healing,AdvancedDomain_Indulgence,AdvancedDomain_Moon,AdvancedDomain_Nature,AdvancedDomain_Nightmare,AdvancedDomain_Sun,AdvancedDomain_Trickery,AdvancedDomain_Truth,AdvancedDomain_Undeath,AdvancedDomain_Zeal,QuickShieldBlock,HealCompanion,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,InvigoratingMercy,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,GreaterCruelty,AdvancedDomain_Air,AdvancedDomain_Cities,AdvancedDomain_Confidence,AdvancedDomain_Darkness,AdvancedDomain_Death,AdvancedDomain_Destruction,AdvancedDomain_Earth,AdvancedDomain_Fire,AdvancedDomain_Freedom,AdvancedDomain_Healing,AdvancedDomain_Indulgence,AdvancedDomain_Moon,AdvancedDomain_Nature,AdvancedDomain_Nightmare,AdvancedDomain_Sun,AdvancedDomain_Trickery,AdvancedDomain_Truth,AdvancedDomain_Undeath,AdvancedDomain_Zeal,QuickShieldBlock,HealCompanion,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="aae9ab12-6b43-4b6f-8808-6be1c097ecb4" />
         <field name="Name" type="NameTableFieldDefinition" value="Champion Level 10 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElucidatingMercy,RadiantArmament_Holy,ResilientTouch,IncredibleCompanionNimble,IncredibleCompanionSavage,GreaterCruelty,AdvancedDomain_Air,AdvancedDomain_Cities,AdvancedDomain_Confidence,AdvancedDomain_Darkness,AdvancedDomain_Death,AdvancedDomain_Destruction,AdvancedDomain_Earth,AdvancedDomain_Fire,AdvancedDomain_Freedom,AdvancedDomain_Healing,AdvancedDomain_Indulgence,AdvancedDomain_Moon,AdvancedDomain_Nature,AdvancedDomain_Nightmare,AdvancedDomain_Sun,AdvancedDomain_Trickery,AdvancedDomain_Truth,AdvancedDomain_Undeath,AdvancedDomain_Zeal,QuickShieldBlock,HealCompanion,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,InvigoratingMercy,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElucidatingMercy,RadiantArmament_Holy,ResilientTouch,IncredibleCompanionNimble,IncredibleCompanionSavage,GreaterCruelty,AdvancedDomain_Air,AdvancedDomain_Cities,AdvancedDomain_Confidence,AdvancedDomain_Darkness,AdvancedDomain_Death,AdvancedDomain_Destruction,AdvancedDomain_Earth,AdvancedDomain_Fire,AdvancedDomain_Freedom,AdvancedDomain_Healing,AdvancedDomain_Indulgence,AdvancedDomain_Moon,AdvancedDomain_Nature,AdvancedDomain_Nightmare,AdvancedDomain_Sun,AdvancedDomain_Trickery,AdvancedDomain_Truth,AdvancedDomain_Undeath,AdvancedDomain_Zeal,QuickShieldBlock,HealCompanion,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3514493f-e860-45c2-8b2b-5f24b3c8c6c5" />
         <field name="Name" type="NameTableFieldDefinition" value="Champion Level 12 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AmplifyingTouch,ElucidatingMercy,RadiantArmament_Holy,ResilientTouch,IncredibleCompanionNimble,IncredibleCompanionSavage,GreaterCruelty,AdvancedDomain_Air,AdvancedDomain_Cities,AdvancedDomain_Confidence,AdvancedDomain_Darkness,AdvancedDomain_Death,AdvancedDomain_Destruction,AdvancedDomain_Earth,AdvancedDomain_Fire,AdvancedDomain_Freedom,AdvancedDomain_Healing,AdvancedDomain_Indulgence,AdvancedDomain_Moon,AdvancedDomain_Nature,AdvancedDomain_Nightmare,AdvancedDomain_Sun,AdvancedDomain_Trickery,AdvancedDomain_Truth,AdvancedDomain_Undeath,AdvancedDomain_Zeal,QuickShieldBlock,HealCompanion,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,InvigoratingMercy,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AmplifyingTouch,ElucidatingMercy,RadiantArmament_Holy,ResilientTouch,IncredibleCompanionNimble,IncredibleCompanionSavage,GreaterCruelty,AdvancedDomain_Air,AdvancedDomain_Cities,AdvancedDomain_Confidence,AdvancedDomain_Darkness,AdvancedDomain_Death,AdvancedDomain_Destruction,AdvancedDomain_Earth,AdvancedDomain_Fire,AdvancedDomain_Freedom,AdvancedDomain_Healing,AdvancedDomain_Indulgence,AdvancedDomain_Moon,AdvancedDomain_Nature,AdvancedDomain_Nightmare,AdvancedDomain_Sun,AdvancedDomain_Trickery,AdvancedDomain_Truth,AdvancedDomain_Undeath,AdvancedDomain_Zeal,QuickShieldBlock,HealCompanion,LoyalWarhorse,AttackOfOpportunity,CorruptedShield,ShieldWarden,SmitePathfinder,AcceleratingTouch,AuraOfCouragePathfinder,ChampionSecurity,Mercy,Cruelty,DivineGrace,DivineHealthPathfinder,BrilliantFlash,DefensiveAdvance,DesperatePrayer,FaithfulSteed,IronRepercussions_Feat,NimbleReprisal,OngoingSelfishness,ViciousVengeance,WeightOfGuilt,Domain_Air,Domain_Cities,Domain_Confidence,Domain_Darkness,Domain_Death,Domain_Destruction,Domain_Earth,Domain_Fire,Domain_Freedom,Domain_Healing,Domain_Indulgence,Domain_Moon,Domain_Nature,Domain_Nightmare,Domain_Pain,Domain_Passion,Domain_Protection,Domain_Sun,Domain_Trickery,Domain_Truth,Domain_Undeath,Domain_Zeal" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -831,49 +838,49 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="59ddb775-3396-4fa3-bb78-3c6f8247f1ce" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 1 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalCompanionRanger,GravityWeapon,HuntedShot,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalCompanionRanger,GravityWeapon,HuntedShot,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="e1962971-e81d-45fe-aea7-3736b429939c" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 2 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="02e22a3b-f05b-43aa-b0f9-9fb5653b5ab7" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 4 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DisruptPreyFeat,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d9187fe3-cca6-4934-ad03-0246e6824df7" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 6 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,DisruptPreyFeat,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="4170e994-cc2c-4b43-8aa0-c19ec0964072" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 8 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,BlindFight,DeadlyAimRanger,WardensBoon,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,BlindFight,DeadlyAimRanger,WardensBoon,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,DisruptPreyFeat,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="24faa2e2-c4fe-48a5-9115-a9492f4074a2" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 10 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DazzlingDisplay,IncredibleCompanion,TwinRiposte,BlindFight,DeadlyAimRanger,WardensBoon,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DazzlingDisplay,IncredibleCompanion,TwinRiposte,BlindFight,DeadlyAimRanger,WardensBoon,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,DisruptPreyFeat,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="781df47c-51f2-4349-80a8-f13353c1b129" />
         <field name="Name" type="NameTableFieldDefinition" value="Ranger Level 12 Class Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DistractingShot,DoublePrey,SecondSting,DazzlingDisplay,IncredibleCompanion,TwinRiposte,BlindFight,DeadlyAimRanger,WardensBoon,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DistractingShot,DoublePrey,SecondSting,DazzlingDisplay,IncredibleCompanion,TwinRiposte,BlindFight,DeadlyAimRanger,WardensBoon,MatureAnimalCompanion,RangersBramble,SkirmishStrike,SnapShot,WarningStripes,DisruptPreyFeat,AnimalFeature,CompanionsCry,EnlargeCompanion,FarShot,SoothingMist,TwinParry,AnimalEmpathy,HuntersAim,AnimalCompanionRanger,GravityWeapon,HealCompanion,HuntedShot,MagicHide,TwinTakedown,SlimeSpit" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1041,126 +1048,133 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="426b5237-35e5-4db8-aa1f-7717ae4a4ab3" />
         <field name="Name" type="NameTableFieldDefinition" value="Human Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,LowLightVision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="14bd03cb-e549-42f6-8e47-01fd068c9229" />
         <field name="Name" type="NameTableFieldDefinition" value="Human Level 5 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,LowLightVision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d3c495c9-567b-437f-8506-d740d93abc36" />
         <field name="Name" type="NameTableFieldDefinition" value="Human Level 9 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,LowLightVision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="82169f93-09b9-4887-9598-e7d46293bda4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Elf Terrain" />
+        <field name="Passives" type="StringTableFieldDefinition" value="WildwoodStride,Dragonborn_Resistance_Cold,Dragonborn_Resistance_Fire" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="943f6210-9e0c-4a11-9de0-29c1e12cd20c" />
         <field name="Name" type="NameTableFieldDefinition" value="Elf Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,AncestralLongevity" />
+        <field name="Passives" type="StringTableFieldDefinition" value="AncestralLongevity,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,Drow_DrowWeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2e873e72-82db-4159-ba2f-2f2f701cbc31" />
         <field name="Name" type="NameTableFieldDefinition" value="Elf Level 5 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,AncestralLongevity" />
+        <field name="Passives" type="StringTableFieldDefinition" value="AncestralLongevity,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,Drow_DrowWeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="769d64c8-c506-4d65-bebe-02855f1d1758" />
         <field name="Name" type="NameTableFieldDefinition" value="Elf Level 9 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,AncestralLongevity" />
+        <field name="Passives" type="StringTableFieldDefinition" value="AncestralLongevity,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,Drow_DrowWeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="85c31354-ec4d-4f76-8241-2070eeba0bfd" />
         <field name="Name" type="NameTableFieldDefinition" value="Dwarf Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dwarf_DwarvenCombatTraining,DwarvenLore,LightStep,UnburdenedIron" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,Dwarf_DwarvenCombatTraining,DwarvenLore,LightlyArmored,ModeratelyArmored,HeavilyArmored,HeftyHauler,ShieldBlock,RockRunner,UnburdenedIron" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="550ea942-1597-4512-8c8d-29cc7244de3b" />
         <field name="Name" type="NameTableFieldDefinition" value="Dwarf Level 5 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dwarf_DwarvenCombatTraining,DwarvenLore,LightStep,UnburdenedIron" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,Dwarf_DwarvenCombatTraining,DwarvenLore,LightlyArmored,ModeratelyArmored,HeavilyArmored,HeftyHauler,ShieldBlock,RockRunner,UnburdenedIron" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c378f1dc-dab2-4cdd-85e8-6fb2ae0e1848" />
         <field name="Name" type="NameTableFieldDefinition" value="Dwarf Level 9 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dwarf_DwarvenCombatTraining,DwarvenLore,LightStep,UnburdenedIron" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,Dwarf_DwarvenCombatTraining,DwarvenLore,LightlyArmored,ModeratelyArmored,HeavilyArmored,HeftyHauler,ShieldBlock,RockRunner,UnburdenedIron" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="e749a4e2-aaa0-4dea-be8c-4b0629cc46a1" />
         <field name="Name" type="NameTableFieldDefinition" value="Half Elf Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,WildwoodStride,Dragonborn_Resistance_Cold,Dragonborn_Resistance_Fire,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="450a5825-47c5-4a7a-9d4a-d7292bd728de" />
         <field name="Name" type="NameTableFieldDefinition" value="Half Elf Level 5 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,WildwoodStride,Dragonborn_Resistance_Cold,Dragonborn_Resistance_Fire,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f2c6982c-907e-4bbc-aa6c-97a652b1b6bb" />
         <field name="Name" type="NameTableFieldDefinition" value="Half Elf Level 9 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,ElementalWrath_Acid,ElementalWrath_Cold,ElementalWrath_Electric,ElementalWrath_Fire,ElvenLore,Elf_WeaponTraining,NimbleElf,WildwoodStride,Dragonborn_Resistance_Cold,Dragonborn_Resistance_Fire,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,Drow_DrowWeaponTraining,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="652d4da9-f4eb-49b6-9001-d5e9f7ba9c12" />
         <field name="Name" type="NameTableFieldDefinition" value="Gnome Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Familiar,AnimalEmpathy,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalEmpathy,BonMot,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,Familiar,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,RootMagic,StifleFlames,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c5d26b77-99e3-4995-b0fb-8f4724ea3724" />
         <field name="Name" type="NameTableFieldDefinition" value="Gnome Level 5 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Familiar,AnimalEmpathy,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalEmpathy,BonMot,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,Familiar,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,RootMagic,StifleFlames,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6c7ce816-9e2f-4840-afdc-15087d1feb58" />
         <field name="Name" type="NameTableFieldDefinition" value="Gnome Level 9 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Familiar,AnimalEmpathy,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AnimalEmpathy,BonMot,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,Familiar,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,RootMagic,StifleFlames,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="ebf6a171-213a-4b20-b274-2c202abfa0a8" />
         <field name="Name" type="NameTableFieldDefinition" value="Halfling Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="HalflingLore,HalflingLuck,DistractingShadows,TitanSlinger" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,CatFall,DirtyTrick,FeatherStep,HalflingLore,Halfling_Lucky,DistractingShadows,TitanSlinger,TerrainExpertise,QuickJump" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="060ce8e6-089c-4336-9505-f72e9831ff9f" />
         <field name="Name" type="NameTableFieldDefinition" value="Halfling Level 5 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="HalflingLore,HalflingLuck,DistractingShadows,TitanSlinger" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,CatFall,DirtyTrick,FeatherStep,HalflingLore,Halfling_Lucky,DistractingShadows,TitanSlinger,TerrainExpertise,QuickJump" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1fdc68ee-94fd-458a-80c0-0fd339f96b72" />
         <field name="Name" type="NameTableFieldDefinition" value="Halfling Level 9 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="HalflingLore,HalflingLuck,DistractingShadows,TitanSlinger" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,CatFall,DirtyTrick,FeatherStep,HalflingLore,Halfling_Lucky,DistractingShadows,TitanSlinger,TerrainExpertise,QuickJump" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1272,28 +1286,28 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b8662360-6477-4cf7-a2ef-32c3f5601f13" />
         <field name="Name" type="NameTableFieldDefinition" value="Copper Dragon Level 1" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Acid,Copper_DragonBreath,Tusks,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Acid,Copper_DragonBreath,Tusks,ScalyHide,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b97cc6be-6e0d-40a9-a404-3a5772753632" />
         <field name="Name" type="NameTableFieldDefinition" value="Copper Dragon Level 5" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Acid,Copper_DragonBreath,Tusks,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Acid,Copper_DragonBreath,Tusks,ScalyHide,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6e7d9748-ecba-4e0c-b698-0ae7fdbb9d36" />
         <field name="Name" type="NameTableFieldDefinition" value="Copper Dragon Level 9" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Acid,Copper_DragonBreath,Tusks,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Acid,Copper_DragonBreath,Tusks,ScalyHide,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6fc909fb-8285-4322-9609-81d0724cbc43" />
         <field name="Name" type="NameTableFieldDefinition" value="Gold Dragon Level 1" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Fire,Gold_DragonBreath,Tusks,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Dragonborn_Resistance_Fire,Gold_DragonBreath,Tusks,ScalyHide,DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,Darkvision,NaturalSkill,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,FeatherStep,FastMovement,IncredibleInitiative,Pet,ShieldBlock,Tough,BattleMedicine,BonMot,CatFall,DirtyTrick,HeftyHauler,QuickJump,RootMagic,SkillTrainingAcrobatics,SkillTrainingArcana,SkillTrainingAthletics,SkillTrainingCrafting,SkillTrainingDeception,SkillTrainingDiplomacy,SkillTrainingIntimidation,SkillTrainingLore,SkillTrainingMedicine,SkillTrainingNature,SkillTrainingOccultism,SkillTrainingPerformance,SkillTrainingReligion,SkillTrainingSociety,SkillTrainingStealth,SkillTrainingSurvival,SkillTrainingThievery,StifleFlames,TerrainExpertise,TrickMagicItem,VirtuosicPerformer" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1419,70 +1433,70 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="943459f7-1651-41b6-892d-b289d5a78026" />
         <field name="Name" type="NameTableFieldDefinition" value="Githyanki Feats Level 1" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Tusks,CrystalLuminesence,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,ToughSkin" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AncestralLongevity,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,GithLore,Gith_MartialProdigy,RemorselessLash,OtherworldlyMagic_Shield,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_Daze,ShieldBlock,TrickMagicItem" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="4db16fb0-af01-4438-b29c-bef8f6c1bad7" />
         <field name="Name" type="NameTableFieldDefinition" value="Githyanki Feats Level 5" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Tusks,CrystalLuminesence,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,ToughSkin" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AncestralLongevity,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,GithLore,Gith_MartialProdigy,RemorselessLash,OtherworldlyMagic_Shield,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_Daze,ShieldBlock,TrickMagicItem" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="903b4022-9c9d-427e-89d7-868e34963334" />
         <field name="Name" type="NameTableFieldDefinition" value="Githyanki Feats Level 9" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Tusks,CrystalLuminesence,OtherworldlyMagic_Shield,OtherworldlyMagic_NeedleDarts,OtherworldlyMagic_AcidSplash,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Firebolt,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_PoisonSpray,OtherworldlyMagic_RayOfFrost,OtherworldlyMagic_ElectricArc,OtherworldlyMagic_EldritchBlast,OtherworldlyMagic_ThornWhip,OtherworldlyMagic_GougingClaw,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_ScatterScree,OtherworldlyMagic_Daze,ToughSkin" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AncestralLongevity,LightlyArmored,ModeratelyArmored,HeavilyArmored,CannyAcumenFortitude,CannyAcumenReflex,CannyAcumenWill,CannyAcumenPerception,GithLore,Gith_MartialProdigy,RemorselessLash,OtherworldlyMagic_Shield,OtherworldlyMagic_ChillTouch,OtherworldlyMagic_DancingLights,OtherworldlyMagic_Friends,OtherworldlyMagic_Light,OtherworldlyMagic_MageHand,OtherworldlyMagic_MinorIllusion,OtherworldlyMagic_TelekineticProjectile,OtherworldlyMagic_Daze,ShieldBlock,TrickMagicItem" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="186ad4ec-cabd-4030-92b7-186d481b1158" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 1 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f8776122-8b18-46ae-b64a-52df3d0dffd5" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 2 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="72f3c616-992a-4f7c-970e-5dbac8dda843" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 4 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1e8dd94c-4ac3-46ec-84e4-6862973843b5" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 6 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5913209a-661a-40f5-bc4a-ee17296b82ba" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 8 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a4cac355-20f7-4a3c-ac05-b17e3905e576" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 10 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="QuickenedCasting,AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,QuickenedCasting,AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2624801c-d158-474a-bd40-c1c56970b144" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard Level 12 Feats" />
-        <field name="Passives" type="StringTableFieldDefinition" value="QuickenedCasting,AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeatPrerequisites,QuickenedCasting,AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
